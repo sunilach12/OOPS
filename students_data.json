@@ -1,0 +1,104 @@
+{
+  "BT1": {
+    "roll_no": "BT1",
+    "name": "Sunil Acharya",
+    "faculty": "BCA",
+    "semester": "II",
+    "subjects": [
+      {
+        "name": "Calcalus",
+        "full_marks": 60,
+        "pass_marks": 24,
+        "obtained_marks": 58
+      },
+      {
+        "name": "sociology",
+        "full_marks": 60,
+        "pass_marks": 50,
+        "obtained_marks": 50
+      },
+      {
+        "name": "English",
+        "full_marks": 60,
+        "pass_marks": 24,
+        "obtained_marks": 52
+      },
+      {
+        "name": "AI",
+        "full_marks": 60,
+        "pass_marks": 24,
+        "obtained_marks": 46
+      },
+      {
+        "name": "Digital Logic",
+        "full_marks": 60,
+        "pass_marks": 24,
+        "obtained_marks": 49
+      }
+    ]
+  },
+  "BT2": {
+    "roll_no": "BT2",
+    "name": "Sujal",
+    "faculty": "BCA",
+    "semester": "II",
+    "subjects": [
+      {
+        "name": "English",
+        "full_marks": 60,
+        "pass_marks": 24,
+        "obtained_marks": 20
+      },
+      {
+        "name": "MAth",
+        "full_marks": 60,
+        "pass_marks": 24,
+        "obtained_marks": 24
+      },
+      {
+        "name": "Social",
+        "full_marks": 60,
+        "pass_marks": 24,
+        "obtained_marks": 30
+      }
+    ]
+  },
+  "00BT1": {
+    "roll_no": "00BT1",
+    "name": "Sanjit Sharma",
+    "faculty": "BIT",
+    "semester": "II",
+    "subjects": [
+      {
+        "name": "Maths",
+        "full_marks": 60,
+        "pass_marks": 24,
+        "obtained_marks": 39
+      },
+      {
+        "name": "Social",
+        "full_marks": 60,
+        "pass_marks": 24,
+        "obtained_marks": 42
+      },
+      {
+        "name": "Python",
+        "full_marks": 60,
+        "pass_marks": 24,
+        "obtained_marks": 45
+      },
+      {
+        "name": "Technical Report Writing",
+        "full_marks": 50,
+        "pass_marks": 20,
+        "obtained_marks": 39
+      },
+      {
+        "name": "Digital Logic",
+        "full_marks": 60,
+        "pass_marks": 24,
+        "obtained_marks": 48
+      }
+    ]
+  }
+}
